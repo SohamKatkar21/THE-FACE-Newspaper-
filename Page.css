@@ -1,0 +1,1100 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html, body{
+    height: 100%;
+    width: 100%;
+    background-color: rgb(141, 7, 7);
+}
+
+
+@font-face {
+    font-family: face;
+    src: url(./Gondens\ DEMO.otf);
+}
+
+
+main{
+    height: 4300px;
+    width: 100%;
+    background-color: #efc79c;
+    border: 4px solid rgb(129, 10, 10);
+    border-radius: 15px;
+}
+
+#midmain{
+    height: 3651px;
+    width: 1000px;
+    background-color: rgb(141, 7, 7);
+    position:absolute;
+    left: 15.5%;
+    top: 150px;
+
+}
+
+#nav{
+    display: flex;
+    justify-content: space-around;
+    gap: 40px;
+    align-items: center;
+
+    h3{
+        font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+font-size: 12px;
+        color: rgb(166, 12, 12);
+    }
+}
+
+#Search{
+    display: flex;
+    justify-content: space-around;
+    gap: 5px;
+    align-items: center;
+    h3{
+        font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+        font-size: 12px;
+        color: rgb(166, 12, 12);
+    }
+
+    i{
+        color: rgb(166, 12, 12);
+        size: 12px;
+    }
+}
+
+
+#A{
+    background-color:rgb(254, 227, 197);
+    height: 70px;
+    border: 4px solid rgb(129, 10, 10);
+    border-radius: 11px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    gap: 150px;
+
+    h1{
+        font-family:Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+        font-size: 40px;
+        color: rgb(166, 12, 12);
+    }
+}
+
+
+#B{
+    height: 500px;
+   background-color:rgb(254, 227, 197);
+    border: 4px solid rgb(129, 10, 10);
+    border-bottom: 0px;
+    border-top: 0px;
+    border-radius: 11px;
+    display: flex;
+
+    #B1{
+        height: 500px;
+        width: 50%;
+        background-color: rgb(254, 227, 197);
+        padding: 20px;
+
+        #B1a{
+            height:20px;
+            width: 65px;
+            border: 1px solid rgb(129, 10, 10);
+            border-radius: 20px;
+            padding-top: 2px;
+            display: flex;
+            gap:15px;
+
+            #date{
+                border:1px solid rgb(129,10,10);
+                border-radius: 10px;
+                height:20px;
+                width:75px;
+                padding-top:2px;
+                padding-right:18px;
+                position:absolute;
+                left:92px;
+                top:90px;
+            }
+
+            h3{
+               font-size: 12px;
+               color: rgb(166, 12, 12);
+               padding-left: 10px;
+            
+            }
+        }
+
+        h1{
+            font-family:Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+          font-size: 50px;
+          padding-top: 5px;
+            color: rgb(166, 12, 12);
+        }
+
+p{ margin-top: 10px;
+    color: rgb(166, 12, 12);
+    font-size: 12px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+#B1b{
+    height: 40px;
+    width: 200px;
+    border: 1px solid rgb(129, 10, 10);
+    border-radius: 20px;
+    margin-top: 15px;
+    text-align: center;
+    padding-top: 12px;
+    font-family:Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    font-size: 11px;
+    color:white;
+    background-color: rgb(166, 12, 12);
+
+}
+
+#Arrows{
+    display:flex;
+    gap: 5px;
+    margin-top: 25px;
+    margin-left: 30px;
+
+
+#B1c{
+    opacity: 0.3;
+    height: 50px;
+    width: 50px;
+    border: 1px solid rgb(129, 10, 10);
+    border-radius: 50%;
+    padding: 10px;
+
+
+i{
+    color: rgb(166, 12, 12);
+    font-size: 27px;
+    text-align: center;
+    
+}
+    }
+
+#B1d{
+    height: 50px;
+    width: 50px;
+    border: 1px solid rgb(129, 10, 10);
+    border-radius: 50%;
+    padding: 10px;
+i{
+    color: rgb(166, 12, 12);
+    font-size: 27px;
+    text-align: center;
+}
+}
+    }}
+
+    #B2{
+        height: 450px;
+        width: 50%;
+        margin:25px;
+        border-radius: 10px;
+        background-image: url(./Karan\ Aujla.jpg);
+        background-color: rgb(254, 227, 197);
+        background-size: cover;
+        background-position:-38px;
+        margin-right: 40px;
+    
+    }}
+
+
+
+
+
+#C{
+    height: 800px;
+    background-color:rgb(254, 227, 197);
+    border: 4px solid rgb(129, 10, 10); 
+      border-bottom: 0px;
+      border-radius: 11px;
+
+      display: grid;
+      grid-template-rows: 66px 266px 66px 266px 66px 66px;
+      grid-template-columns: repeat(4, 1fr);
+      grid-gap: 0px;
+
+      grid-template-areas:
+        "up up up up"
+        "up11 up11 up13 up14"
+        "mid11 mid11 mid13 mid14"
+        "mid21 mid22 mid22 mid24"
+        "down11 down12 down12 down14"
+        "down down down down";
+
+#C1{
+grid-area: up;
+padding:15px;
+padding-left:35px;
+font-size: 20px;
+padding-bottom:60px;
+color:rgb(166,12,12);
+font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    
+ }
+
+#C2{
+    grid-area: up11;
+    border-radius: 8px;
+    margin: 15px;
+    margin-bottom: 0px;
+    background-image: url(./BRICS\ .jpeg);
+    background-size: cover;
+    margin-right: 0px;
+}
+
+#C3{
+    grid-area: up13;
+    background-image: url(./Court.jpeg);
+    background-size: 230px;
+    background-position: 0px -80px;
+
+    border-radius: 8px;
+    margin: 15px;
+    margin-bottom: 0px;
+    margin-right:0px;
+}
+
+#C4{
+    grid-area: up14;
+    background-image:url(./Data\ center.jpeg);
+    background-size: cover;
+    background-position:-10px;
+    border-radius: 8px;
+    margin: 15px;
+    margin-bottom: 0px;
+
+}
+
+#C5{
+    grid-area: mid11;
+    background-color: transparent;
+    margin-left: 10px;
+    margin-right: 0px;
+
+    #C51{
+        height:16px;
+        width:60px;
+        background-color: transperent;
+        font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+        padding:2px;
+        text-align: center;
+        font-size: 14px;
+        border:1px solid rgb(166,12,12);
+        border-radius:9px;
+        margin-top:4px;
+        margin-left:3px;
+        color:rgb(166, 12, 12)
+    }
+
+    h4{
+        font-family:system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+        font-size: 12px;
+        margin-top:3px;
+        color:rgb(166,12,12);
+        margin-left:3px;
+        
+    }
+
+}
+
+#C6{
+    grid-area: mid13;
+    background-color: trasperent;
+    margin-left: 10px;
+    margin-right: 0px;
+
+
+ #C61{
+        height:16px;
+        width:40px;
+        background-color: transperent;
+        font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+        padding:2px;
+        text-align: center;
+        font-size: 14px;
+        border:1px solid rgb(166,12,12);
+        border-radius:9px;
+        margin-top:4px;
+        margin-left:3px;
+        color:rgb(166, 12, 12)
+    }
+
+    h4{
+        font-family:system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+        font-size: 12px;
+        margin-top:3px;
+        color:rgb(166,12,12);
+        margin-left:3px;
+        
+    }
+}
+
+#C7{
+    grid-area: mid14;
+    background-color: trasperent;
+    margin-left: 10px;
+    margin-right: 10px;
+
+#C71{
+        height:16px;
+        width:40px;
+        background-color: transperent;
+        font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+        padding:2px;
+        text-align: center;
+        font-size: 14px;
+        border:1px solid rgb(166,12,12);
+        border-radius:9px;
+        margin-top:4px;
+        margin-left:3px;
+        color:rgb(166, 12, 12)
+    }
+
+    h4{
+        font-family:system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+        font-size: 12px;
+        margin-top:3px;
+        color:rgb(166,12,12);
+        margin-left:3px;
+        
+    }
+
+}
+
+#C8{
+    grid-area: mid21;
+    background-image:url(./Reserve\ bank\ of\ india.jpeg);
+    background-size: 230px;
+    background-position: 3px -70px;
+
+    border-radius: 8px;
+    margin: 15px;
+    margin-bottom: 0px;
+    margin-right: 0px;
+}
+
+#C9{
+    grid-area: mid22;
+    background-image:url(./WAR.jpeg);
+    background-size: cover;
+    background-position: 0px -20px;
+    border-radius: 8px;
+    margin: 15px;
+    margin-bottom: 0px;
+    margin-right: 0px;
+}
+
+#C10{
+    grid-area: mid24;
+    background-image:url(./FIFA.jpeg);
+    background-size: cover;
+    background-position: 0px -25px;
+    border-radius: 8px;
+    margin: 15px;
+    margin-bottom: 0px;
+
+}
+
+#C11{
+    grid-area: down11;
+    background-color: transperent;
+    margin-left: 10px;
+    margin-right: 0px;
+
+    #C111{
+        height:16px;
+        width:55px;
+        background-color: transperent;
+        font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+        padding:2px;
+        text-align: center;
+        font-size: 14px;
+        border:1px solid rgb(166,12,12);
+        border-radius:9px;
+        margin-top:4px;
+        margin-left:3px;
+        color:rgb(166, 12, 12)
+    }
+
+    h4{
+        font-family:system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+        font-size: 12px;
+        margin-top:3px;
+        color:rgb(166,12,12);
+        margin-left:3px;
+        
+    }
+}
+
+#C12{
+    grid-area: down12;
+    background-color: transperent;
+    margin-left: 10px;
+    margin-right: 0px;
+
+      #C112{
+        height:16px;
+        width:40px;
+        background-color: transperent;
+        font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+        padding:2px;
+        text-align: center;
+        font-size: 14px;
+        border:1px solid rgb(166,12,12);
+        border-radius:9px;
+        margin-top:4px;
+        margin-left:3px;
+        color:rgb(166, 12, 12)
+    }
+
+    h4{
+        font-family:system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+        font-size: 12px;
+        margin-top:3px;
+        color:rgb(166,12,12);
+        margin-left:3px;
+    }
+}
+
+#C13{
+    grid-area: down14;
+    background-color: trasperent;
+    margin-left: 10px;
+    margin-right: 10px;
+
+     #C113{
+        height:16px;
+        width:50px;
+        background-color: transperent;
+        font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+        padding:2px;
+        text-align: center;
+        font-size: 14px;
+        border:1px solid rgb(166,12,12);
+        border-radius:9px;
+        margin-top:4px;
+        margin-left:3px;
+        color:rgb(166, 12, 12)
+    }
+
+    h4{
+        font-family:system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+        font-size: 12px;
+        margin-top:3px;
+        color:rgb(166,12,12);
+        margin-left:3px;
+        
+    }
+}
+
+#C14{
+    grid-area: down;
+    
+
+    button{
+        background-color: rgb(166,12,12);
+        border-radius: 20px;
+        height: 40px;
+        width:900px;
+        margin: 15px;
+        margin-left:45px;
+        font-family:Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+        color:aliceblue;
+        border: 1px solid rgb(166,12,12);
+
+    }
+    
+}
+
+
+
+
+
+        
+
+
+      
+}
+#D{
+    height: 600px;
+    background-color: rgb(254, 227, 197);
+    border: 4px solid rgb(129, 10, 10);
+      border-bottom: 0px;
+      border-radius: 11px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+
+      #D1{
+        width:50%;
+        height:600px;
+        background-color: transperent;
+         border:2px solid rgb(166, 12, 12);
+         border-left: 0px;
+         padding:22px;
+         
+         #D11{
+         height:550px;
+         width:450px;
+         border-radius: 7px;
+         background-image: url(./Arjitsingh\ Portrait.webp);
+         background-size: cover;
+         background-position: -40px;
+        }
+         
+      }
+
+      #D2{
+        width:50%;
+        height:600px;
+        background-color:transparent;
+        border:2px solid rgb(166, 12, 12);
+        border-right:0px;
+
+        #D21{
+            height:100%;
+            width:100%;
+            background-image: url(./Top\ Tracks.png);
+            background-size: 550px;;
+            background-position: 0px 10px;
+        }
+      }
+
+
+}
+#E{
+    height: 400px;
+    background-color: rgb(254, 227, 197);
+    border: 4px solid rgb(129, 10, 10);
+      border-bottom: 0px;
+      border-radius: 11px;
+
+      display: grid;
+      grid-template-rows:80px 320px;
+      grid-template-columns: 1fr 1fr 1fr 1fr;
+
+      grid-template-areas: 
+      "up up up up"
+      "down1 down2 down3 down4";
+    
+#E1{
+grid-area:up;
+
+h1{
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    margin:20px;
+    margin-left:40px;
+    font-size: 38px;
+    color:rgb(166, 12, 12);
+}
+
+
+}
+
+#E2{
+grid-area:down1;
+padding:15px;
+
+#E21{
+    height:75%;
+    width:100%;
+    background-image: url(./Shirt1-removebg-preview.png);
+    background-size: cover;
+    border:2px solid rgb(166, 12, 12);
+    border-radius:10px;
+}
+h5{
+    margin-left:5px;
+    margin-top: 3px;
+    font-family: monospace;
+    color:rgb(166, 12, 12);
+}
+}
+
+#E3{
+grid-area:down2;
+padding:15px;
+
+h5{
+    margin-left:5px;
+    margin-top: 3px;
+    font-family: monospace;
+    color:rgb(166, 12, 12);
+}
+
+#E31{
+    height:93%;
+    width:100%;
+    background-image: url(./Shirt2-removebg-preview.png);
+    background-size: 250px; 
+    background-position: -17px 10px;
+    border:2px solid rgb(166, 12, 12);
+    border-radius:10px;
+    
+}
+}
+
+#E4{
+grid-area:down3;
+padding:15px;
+
+#E41{
+    height:75%;
+    width:100%;
+    background-image: url(./Shoe_pic-removebg-preview.png);
+    background-size: 220px; 
+    background-position: 1px;
+    border:2px solid rgb(166, 12, 12);
+    border-radius:10px;
+    
+}
+h5{
+    margin-left:5px;
+    margin-top: 3px;
+    font-family: monospace;
+    color:rgb(166, 12, 12);
+}
+}
+
+#E5{
+grid-area:down4;
+padding:15px;
+
+#E51{
+    height:75%;
+    width:100%;
+    background-color: transparent; 
+    border:2px solid rgb(166, 12, 12);
+    border-radius:10px;
+    
+    h3{
+        text-align: center;
+        margin-top: 95px;
+        font-family:Verdana, Geneva, Tahoma, sans-serif;
+        color:rgb(166, 12, 12);
+    }
+}
+}
+
+
+
+
+}
+
+#F{
+    height: 650px;
+    background-color: rgb(254, 227, 197);
+    border: 4px solid rgb(129, 10, 10);
+      border-bottom: 0px;
+      border-radius: 11px;
+
+      display:grid;
+      grid-template-rows: 81px 162px 162px 162px 81px;
+      grid-template-columns: 20% 20% 40% 20% ;
+      grid-template-areas: 
+      "top top top top"
+      "up1 up2 up3 up4"
+      "mid1 mid2 mid3 mid4"
+      "down1 down2 down3 down4"
+      "bottom bottom bottom bottom" ;
+
+      #F1{
+        grid-area:top;
+        border-bottom: 1px solid rgb(166, 12, 12);
+
+
+        h1{
+            font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+            margin-left: 40px;
+            margin-top: 18px;
+            font-size: 40px;
+            color: rgb(166, 12, 12);
+
+        }
+      }
+
+      #F2{
+        grid-area:up1;
+        padding-top:60px;
+        padding-left: 20px;
+
+        h1,h5{
+            font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+            color:rgb(166, 12, 12)
+        }
+      }
+
+      #F3{
+        grid-area:up2;
+        padding:11px;
+
+        #img1{
+            height:140px;
+            width:175px;
+            background-image:url(https://imgs.search.brave.com/zD73djyap6grfM6v8WhR2npQtzQ-W2Ro8mwteJ29L_U/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9zdGF0/aWMudmVjdGVlenku/Y29tL3N5c3RlbS9y/ZXNvdXJjZXMvdGh1/bWJuYWlscy8wMjYv/Nzg5LzU0NC9zbWFs/bC9mdXR1cmlzdGlj/LXNwb3J0LWNhci13/aXRoLWdsb3dpbmct/bGVkLWxpZ2h0cy1n/ZW5lcmF0aXZlLWFp/LXBob3RvLmpwZw);
+            background-size: 210px;
+            background-position: -15px;
+            border-radius:10px;
+        }
+      }
+
+      #F4{
+        grid-area:up3;
+
+        h2{
+            font-size: 17px;
+            margin-top: 17px;
+            font-family:Georgia, 'Times New Roman', Times, serif;
+            color:rgb(166, 12, 12);
+        }
+      }
+
+      #F5{
+        grid-area:up4;
+        padding: 50px;
+        
+        i{
+            font-size: 60px;
+            color: rgb(166, 12, 12);
+        }
+      }
+
+      #F6{
+        grid-area:mid1;
+        padding-top:60px;
+        padding-left: 20px;
+
+        h1,h5{
+            font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+            color:rgb(166, 12, 12);
+        }
+      }
+
+      #F7{
+        grid-area:mid2;
+        padding:11px;
+
+        #img2{
+            height:140px;
+            width:175px;
+            background-image:url(https://imgs.search.brave.com/Nlghww42AcXvUr0QkVKrb0eo1kH-DTw0QoAEjAobR6k/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9tZWRp/YS5nZXR0eWltYWdl/cy5jb20vaWQvMTMw/OTAxODU2NS9waG90/by9jb25jZXB0LWZ1/dHVyaXN0aWMtZ2xv/d2luZy1lbGVjdHJp/Yy1iaWtlLmpwZz9z/PTYxMng2MTImdz0w/Jms9MjAmYz16SkpP/UjA0VGwyUEt5cG1U/cmtrWUJxUjhidk1o/ZVp0eFlacEdISjhj/aVhFPQ);
+            background-size: 350px;
+            background-position: -80px;
+            border-radius:10px;
+        }
+      }
+
+      #F8{
+        grid-area:mid3;
+
+        h2{
+            font-size: 17px;
+            margin-top: 17px;
+            font-family:Georgia, 'Times New Roman', Times, serif;
+            color:rgb(166, 12, 12);
+        }
+      }
+
+      #F9{
+        grid-area:mid4;
+        padding: 50px;
+        
+        i{
+            font-size: 60px;
+            color: rgb(166, 12, 12);
+        }
+      }
+
+      #F10{
+        grid-area:down1;
+        padding-top:60px;
+        padding-left: 20px;
+
+        h1,h5{
+            font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+            color:rgb(166, 12, 12);
+        }
+        
+            
+      }
+
+      #F11{
+        grid-area:down2;
+        padding:11px;
+
+        #img3{
+            height:140px;
+            width:175px;
+            background-image:url(https://imgs.search.brave.com/9JYUGAd-hWoEGqpq_G1EfTSrO-bV_7CRXuyegHjHaLU/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly90aHVt/YnMuZHJlYW1zdGlt/ZS5jb20vYi9nZW5l/cmF0ZWQtaW1hZ2Ut/ZnV0dXJpc3RpYy1l/bGVjdHJpYy1xdWFk/LWJpa2UtYmx1ZS1u/ZW9uLWxpZ2h0cy1k/YXJrLWJhY2tncm91/bmQtNDM5MDE4Nzg5/LmpwZw);
+            background-size: cover;
+            background-position: 0px -95px;
+            border-radius:10px;
+        }
+        
+      }
+
+      #F12{
+        grid-area:down3;
+
+        h2{
+            font-size: 17px;
+            margin-top: 17px;
+            font-family:Georgia, 'Times New Roman', Times, serif;
+            color:rgb(166, 12, 12);
+        }
+      }
+
+      #F13{
+        grid-area:down4;
+        padding: 50px;
+        
+        i{
+            font-size: 60px;
+            color: rgb(166, 12, 12);
+        }
+      }
+
+      #F14{
+        grid-area:bottom;
+        padding: 20px;
+        padding-left: 43px;
+        border-top: 1px solid rgb(166, 12, 12);
+    
+        
+        button{
+            width:900px;
+            height: 40px;
+            border-radius: 20px;
+            font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+            background-color: rgb(166, 12, 12);
+            color:azure
+        }
+      }
+
+
+}
+
+
+
+
+
+
+#G{
+    height: 300px;
+    background-color: rgb(254, 227, 197);
+    border: 4px solid rgb(129, 10, 10);
+      border-bottom: 0px;
+      border-radius: 11px;
+      
+      display: grid;
+      grid-template-rows: 25% 75%;
+      grid-template-columns: 1fr 1fr 1fr 1fr;
+      grid-template-areas: 
+      "up up up up"
+      "down1 down2 down3 down4";
+
+      #G1{
+        grid-area: up;
+        display: flex;
+        justify-content:space-around;
+        gap:600px;
+        align-items: center;
+
+h1{
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    font-size: 43px;
+    color:rgb(166, 12, 12);
+}
+h4{
+    color:rgb(166, 12, 12);
+}
+
+      }
+
+      #G2{
+        grid-area:down1;
+          
+        
+        #G21{
+            height:95%;
+            width:90%;
+            background-image:url(./Magzine\ Cover\ Pic\ 1.jpeg);
+            background-size: 210px;
+            background-position:7px 0px;
+            margin-left:13px;
+            border-radius: 10px;
+        }
+      }
+
+      #G3{
+        grid-area:down2;
+        
+        #G31{
+            height:95%;
+            width:90%;
+            background-image:url(./Magzine\ Cover\ Pic\ 2.jpeg);
+            background-size: 200px;
+            background-position: 10px -10px;
+            margin-left:13px;
+            border-radius: 10px;
+        }
+      }
+
+      #G4{
+        grid-area: down3;
+  
+        
+        #G41{
+            height:95%;
+            width:90%;
+            background-image:url(./magzine\ Pic\ 3.jpeg);
+            background-size: 220px;
+            background-position: 0px 10px;
+            margin-left:13px;
+            margin-left:13px;
+            border-radius: 10px;
+        }
+      }
+      
+    #G5{
+        grid-area:down4;
+        
+        #G51{
+            height:95%;
+            width:90%;
+            background-image:url(./Magzine\ Pic\ 4.jpeg);
+            background-size: 200px;
+            background-position: 10px 0px;
+            margin-left:13px;
+            margin-left:13px;
+            border-radius: 10px;
+        }
+    }
+}
+#H{
+    height: 80px;
+    background-color: rgb(254, 227, 197);
+    border: 4px solid rgb(129, 10, 10);
+      border-bottom: 0px;
+      border-radius: 11px;
+
+      h1{
+        text-align: center;
+        margin-top: 8px;
+        font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+        font-size: 50px;
+        color:rgb(166, 12, 12)
+      }
+}
+#I{
+    height: 200px;
+    background-color: rgb(254, 227, 197);
+    border: 4px solid rgb(129, 10, 10);
+    border-bottom: 0px;
+    border-radius: 11px;
+    display: flex;
+
+    #I1{
+        height:200px;
+        width:25%;
+        padding: 20px;
+
+        h2{
+            font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+            color:rgb(166, 12, 12); 
+        }
+        h5{
+            font-family: monospace;
+            color:rgb(166, 12, 12)
+        }
+
+    }
+
+    #I2{
+        height:200px;
+        width:25%;
+        padding: 20px;
+
+        h2{
+            font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+            color:rgb(166, 12, 12); 
+        }
+        h5{
+            font-family: monospace;
+            color:rgb(166, 12, 12)
+        }
+
+    }
+
+    #I3{
+        height:200px;
+        width:25%;
+        padding: 20px;
+
+        h2{
+            font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+            color:rgb(166, 12, 12); 
+        }
+        h5{
+            font-family: monospace;
+            color:rgb(166, 12, 12)
+        }
+    }
+    #I4{
+        height:200px;
+        width:25%;
+        padding:20px;
+        
+        h2{
+            font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+            color:rgb(166, 12, 12)
+        }
+
+        #input{
+            width:200px;
+            color: rgb(166, 12, 12);
+        border-radius: 9px;
+        border: 1px solid rgb(166, 12, 12) ;
+            background-color: bisque;
+            padding:2px;
+        }
+
+
+        #logo{
+            display:flex;
+            gap: 7px;
+            margin-top: 20px;
+            height:100px;
+            width:10px;
+
+            i{
+                font-size:30px;
+                margin-left: 18px;
+                margin-top: 10px;
+                color: rgb(166, 12, 12);
+            }
+
+        }
+    }
+}
+#J{
+    height: 50px;
+    background-color: rgb(254, 227, 197);
+    border: 4px solid rgb(129, 10, 10);
+    border-radius: 11px;
+
+    h6{
+        text-align: center;
+        margin-top:10px;
+        color: rgb(166,12,12);
+    }
+}
